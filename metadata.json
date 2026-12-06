@@ -1,0 +1,8 @@
+{
+  "name": "Jaksh Pickles",
+  "description": "Sun-cured Indian village achaar crafted in Unjha, Gujarat for grocers, kirana chains, and restaurant kitchens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

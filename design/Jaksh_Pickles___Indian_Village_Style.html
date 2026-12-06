@@ -1,0 +1,613 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jaksh Pickles — Gaon Craft &amp; Wholesale Trade</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'light-primary': '#A63A1E',
+            'light-on-primary': '#FFFFFF',
+            'light-primary-container': '#862B13',
+            'light-on-primary-container': '#FFE5DD',
+            'light-secondary': '#2D4F22',
+            'light-on-secondary': '#FFFFFF',
+            'light-secondary-container': '#DCE8D3',
+            'light-on-secondary-container': '#1B3314',
+            'light-surface': '#F6EFE2',
+            'light-surface-container-lowest': '#FCF8F0',
+            'light-surface-container-low': '#EFE4D0',
+            'light-surface-container': '#E7D8C0',
+            'light-surface-variant': '#E2D3BA',
+            'light-on-surface': '#261A12',
+            'light-on-surface-variant': '#594639',
+            'light-outline-variant': '#D6C6B0',
+            'turmeric': '#C98212',
+          },
+          fontFamily: {
+            'headline': ['"Rozha One"', 'serif'],
+            'body': ['"Hind"', 'sans-serif'],
+            'mono': ['"Spline Sans Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-lg': ['54px', { lineHeight: '60px', letterSpacing: '-0.2px', fontWeight: '400' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '400' }],
+            'headline-lg': ['38px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '400' }],
+            'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+            'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+            'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+            'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+            'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+            'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+            'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+          },
+          borderRadius: {
+            'sm': '4px',
+            'DEFAULT': '8px',
+            'md': '8px',
+            'lg': '12px',
+            'full': '9999px',
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&amp;family=Rozha+One&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .village-band {
+      background-image: repeating-linear-gradient(
+        90deg,
+        #A63A1E 0px,
+        #A63A1E 12px,
+        #C98212 12px,
+        #C98212 24px,
+        #2D4F22 24px,
+        #2D4F22 36px,
+        #F6EFE2 36px,
+        #F6EFE2 48px
+      );
+      height: 6px;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Village Handloom Ribbon -->
+    <div class="village-band w-full" aria-hidden="true"></div>
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-30 border-b border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-5 lg:px-12 py-4 flex items-center justify-between gap-6">
+        <a href="#top" class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center border border-light-primary-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_florist</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface leading-none tracking-wide">JAKSH PICKLES</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">GAON ACHAAR · WHOLESALE</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-8">
+          <a href="#catalog" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors">Achaar Catalog</a>
+          <a href="#formats" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors">Pack Formats</a>
+          <a href="#specs" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors">Trade Specs</a>
+          <a href="../about-village/VillageStory.html" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors">Our Story</a>
+          <a href="#wholesale-form" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors">Bulk Inquiry</a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <a href="#wholesale-form" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors whitespace-nowrap">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Request Quote</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Split Hero Section -->
+      <section class="border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-5 lg:px-12 py-12 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-6 flex flex-col gap-6">
+            <div class="inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-sm border border-light-outline-variant bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-label-md text-light-primary" aria-hidden="true">wb_sunny</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">SUN-CURED IN UNJHA, GUJARAT · TRADE &amp; EXPORT</span>
+            </div>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+              Village courtyard achaar, packed in Jaksh jars for trade.
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Hand-cut mangoes, kagzi limes, and whole garlic slow-cured under the village sun in cold-pressed kachchi ghani mustard oil. Supplied in 12 oz Jaksh retail cases and 20 kg kitchen pails for grocers, kirana chains, and restaurant kitchens.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#wholesale-form" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg">Request Wholesale Quote</span>
+              </a>
+              <a href="#catalog" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg">Explore Achaar Catalog</span>
+              </a>
+            </div>
+
+            <!-- Trade Metrics Strip -->
+            <div class="grid grid-cols-3 gap-4 pt-6 border-t border-light-outline-variant">
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">MOQ 5 CASES</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Assorted village recipes</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">18 MONTHS</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Sun-cured shelf life</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">3–5 DAYS</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Pan-India &amp; export dispatch</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded border-2 border-light-outline-variant bg-light-surface-container-lowest p-3 flex flex-col gap-3">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBFX_fUlStWIpCmvS-QTSEeSwFOOXB7wYITtgLIPCDQmJaoWZhrBkK7vBrK8bFTSeCQnZawy-CUOoxJxvPd4QfNuj8Z_tKeWsDeNaGCcSrq1cwwi4RGZk5zQNjX8YRm9Ypb44OiDbyvbPA8XKgbd4lyeezXpgqYRJKW0gBnpkVzMJp5cOy6RjFtaU8tB-ZwOII7DW0GqBjFWKFkSuZ1nnEEQxyynEpV9b8g1JolQSi8tw3xveUze09Sdu4UyQ" alt="Traditional Jaksh Pickles glass jars on a woven village mat with dried red chilies, mustard seeds, and raw mangoes" class="w-full aspect-[4/3] object-cover rounded-sm" data-stitch-original-src="f20c9c07b6f1ff2f===../../images/hero_village_jars.jpg">
+              <div class="flex flex-wrap items-center justify-between gap-2 px-1">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">KACHCHI GHANI MUSTARD OIL</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">HAND-POUNDED WHOLE SPICES</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Flavor Catalog Strip -->
+      <section id="catalog" class="border-b border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-5 lg:px-12 py-16 flex flex-col gap-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div class="flex flex-col gap-2 max-w-2xl">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">VILLAGE PANTRY LINEUP</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+                Four courtyard recipes in signature Jaksh jars.
+              </h2>
+            </div>
+
+            <!-- Heat Filter Chips -->
+            <div role="group" aria-label="Filter recipes by heat level" class="flex flex-wrap items-center gap-2">
+              <button type="button" data-heat-filter="all" class="heat-filter-btn px-4 py-2 rounded-full border border-light-primary bg-light-primary text-light-on-primary transition-colors cursor-pointer">
+                <span data-design-text-token="label-md" class="font-body text-label-md">All Recipes</span>
+              </button>
+              <button type="button" data-heat-filter="mild" class="heat-filter-btn px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary transition-colors cursor-pointer">
+                <span data-design-text-token="label-md" class="font-body text-label-md">Mild</span>
+              </button>
+              <button type="button" data-heat-filter="medium" class="heat-filter-btn px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary transition-colors cursor-pointer">
+                <span data-design-text-token="label-md" class="font-body text-label-md">Medium</span>
+              </button>
+              <button type="button" data-heat-filter="fiery" class="heat-filter-btn px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary transition-colors cursor-pointer">
+                <span data-design-text-token="label-md" class="font-body text-label-md">Fiery</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <!-- SKU 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-heat="medium" class="sku-card rounded border border-light-outline-variant bg-light-surface-container-lowest p-5 flex flex-col justify-between gap-4 h-full">
+              <div class="flex flex-col gap-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDrDZPBbqoGEpo-UTzIIgCJxBPrt-T9vhtS2qfpZyoHfU3UbyfOWLcTT_rIxkCuxTRUaCott4IrkFPNb8YvMghHAveeqzDLyubR5uUCaMQL2Fxtj603k969m0hoYSNr8PpyGG1B-3AwqPkn7hYos6hnr1z4m73dGmqd-sW8isXGpOgG1ShTjp7UGc1L1aA3y8aKYm4v1RgpkUseVFoEM_V0MP9EDaLfOJJDpLbA_mv-FZ9LYK0Mm2AGUk6rWVncBg" alt="Jaksh glass jar of Kairi Mango Achaar on terracotta tile" class="w-full aspect-[4/3] object-cover rounded-sm border border-light-outline-variant" data-stitch-original-src="86503a7bc74e5878===../../images/village_mango_achaar.jpg">
+                <header class="flex flex-col gap-1">
+                  <div class="flex items-center justify-between gap-2">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">SKU JP-101</span>
+                    <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-body text-label-sm">Medium</span>
+                  </div>
+                  <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Kairi Mango Achaar</h3>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Sun-dried Rajapuri raw mango in cold-pressed mustard oil with cracked methi and saunf.
+                </p>
+              </div>
+              <div class="pt-3 border-t border-light-outline-variant flex items-center justify-between gap-2">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">12 OZ JAR · 20 KG</span>
+                <button type="button" data-select-sku="Kairi Mango Achaar (JP-101)" class="select-sku-btn inline-flex items-center gap-1 text-light-primary hover:underline cursor-pointer">
+                  <span data-design-text-token="label-md" class="font-body text-label-md">Add to Quote</span>
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- SKU 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-heat="fiery" class="sku-card rounded border border-light-outline-variant bg-light-surface-container-lowest p-5 flex flex-col justify-between gap-4 h-full">
+              <div class="flex flex-col gap-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBmfEzwWfGC4UyR6x_hUYNmZ9W3scsei_5G4F7GNUxFejGKklxlcwqtwbH28DRAy4pD4xP14r5Hh1M2LGLX0OyXS8EAtmcfvgumuTTZ_uf5x8YoGtGeeV0fKqvJqA4GvQdJHzwvsuPkNb6p5IWXYS4IfVKZzSVXQf3qoIOuUG4_6po1cQ1twAx2E3m-0aGLLphcX8IBQQ0OSAkDupeA6-IoIWhMvnlvet1WAlK01B0pMOq3swT1g_tmzxG1URE" alt="Jaksh glass jar of Nimbu and Kashmiri Mirch achaar" class="w-full aspect-[4/3] object-cover rounded-sm border border-light-outline-variant" data-stitch-original-src="37d7fbaf6ca2d75a===../../images/village_lime_chili.jpg">
+                <header class="flex flex-col gap-1">
+                  <div class="flex items-center justify-between gap-2">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">SKU JP-102</span>
+                    <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-sm bg-light-primary text-light-on-primary font-body text-label-sm">Fiery</span>
+                  </div>
+                  <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Nimbu &amp; Kashmiri Mirch</h3>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Courtyard-cured kagzi lime wedges folded with hand-pounded red chili and roasted ajwain.
+                </p>
+              </div>
+              <div class="pt-3 border-t border-light-outline-variant flex items-center justify-between gap-2">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">12 OZ JAR · 20 KG</span>
+                <button type="button" data-select-sku="Nimbu &amp; Kashmiri Mirch (JP-102)" class="select-sku-btn inline-flex items-center gap-1 text-light-primary hover:underline cursor-pointer">
+                  <span data-design-text-token="label-md" class="font-body text-label-md">Add to Quote</span>
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- SKU 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-heat="medium" class="sku-card rounded border border-light-outline-variant bg-light-surface-container-lowest p-5 flex flex-col justify-between gap-4 h-full">
+              <div class="flex flex-col gap-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCoIW-dw8OixIVGHbO6qUxyLAUyay_McnpjOz2HebuMLCT1ilAwPGU2M2Gju_FK5v5Qu_dwX5Zp3JYAjOewYQrpMtuh2TRzY_x8nnFE9JWJQu9ICPswrodfEafpxCLOfedkVvaZ2zMlJAzwf-uHnekKZ4u7I1ObX7JYc0H2l5RbDMprHljOE8eGUuDYilp_82gfuBAwXekkcP0IHVz2Ue41RhLj3T8SoKWMTogCOnhK3oX0nb91vkDhGxHv0PYMgg" alt="Jaksh glass jar of Lahsun and Methi Achaar on woven bamboo mat" class="w-full aspect-[4/3] object-cover rounded-sm border border-light-outline-variant" data-stitch-original-src="ce456984507ed8b0===../../images/village_spiced_garlic.jpg">
+                <header class="flex flex-col gap-1">
+                  <div class="flex items-center justify-between gap-2">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">SKU JP-103</span>
+                    <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-body text-label-sm">Medium</span>
+                  </div>
+                  <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Lahsun &amp; Methi Achaar</h3>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Whole peeled garlic cloves slow-cured in tamarind, haldi, and toasted black mustard.
+                </p>
+              </div>
+              <div class="pt-3 border-t border-light-outline-variant flex items-center justify-between gap-2">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">12 OZ JAR · 20 KG</span>
+                <button type="button" data-select-sku="Lahsun &amp; Methi Achaar (JP-103)" class="select-sku-btn inline-flex items-center gap-1 text-light-primary hover:underline cursor-pointer">
+                  <span data-design-text-token="label-md" class="font-body text-label-md">Add to Quote</span>
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- SKU 4 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-heat="mild" class="sku-card rounded border border-light-outline-variant bg-light-surface-container-lowest p-5 flex flex-col justify-between gap-4 h-full">
+              <div class="flex flex-col gap-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDDu2KKX1dUkcQTA_rbVrovKmt4Sd25F0stJ92a4yMMWAD2KT83RyjQhnxThsSo2mEyLZrUENnaMroamwvH9bvXjRt_LJMdnIRDhhfGPJBbRGLUBWXjBfFf_sY2ZAqXG1Y6bu7sXZbarMMPpMkvbLZzOogeKPdWzkVHfwg30h68_SUzUKJYX4HBi550Fv3BHh4uzO0tHQF5puIJJw2Jnetqt421TiUtTmtgF_2m2o7J2ejb4PHYmHjcVPmYVtTH" alt="Jaksh glass jar of Gajar-Gobhi Shalgam winter pickle" class="w-full aspect-[4/3] object-cover rounded-sm border border-light-outline-variant" data-stitch-original-src="f5150ce6d3e9da82===../../images/village_gajar_gobhi.jpg">
+                <header class="flex flex-col gap-1">
+                  <div class="flex items-center justify-between gap-2">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">SKU JP-104</span>
+                    <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-sm bg-light-surface-variant text-light-on-surface font-body text-label-sm">Mild</span>
+                  </div>
+                  <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Gajar-Gobhi Shalgam</h3>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Crisp winter carrot, cauliflower, and turnip medley in spiced jaggery-vinegar brine.
+                </p>
+              </div>
+              <div class="pt-3 border-t border-light-outline-variant flex items-center justify-between gap-2">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">12 OZ JAR · 20 KG</span>
+                <button type="button" data-select-sku="Gajar-Gobhi Shalgam (JP-104)" class="select-sku-btn inline-flex items-center gap-1 text-light-primary hover:underline cursor-pointer">
+                  <span data-design-text-token="label-md" class="font-body text-label-md">Add to Quote</span>
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pack Size & MOQ Breakdown -->
+      <section id="formats" class="border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-5 lg:px-12 py-16 flex flex-col gap-10">
+          <div class="flex flex-col gap-2 max-w-2xl">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">PACK FORMATS &amp; MINIMUMS</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+              Packed for village grocers, supermarkets, and dhabas.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+            <!-- Retail Case Pack -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-7 flex flex-col justify-between gap-6 h-full">
+              <div class="flex flex-col gap-4">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-secondary tabular-nums">12 × 12 OZ JAKSH JARS</span>
+                  <span data-design-text-token="mono-sm" class="shrink-0 px-2.5 py-1 rounded-sm bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface">MOQ 5 CASES</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Retail Jar Case Pack</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Shelf-ready glass jars stamped with the Jaksh village seal, batch date, and scannable barcodes for specialty grocers and regional supermarkets.
+                </p>
+                <ul class="flex flex-col gap-2 pt-2 border-t border-light-outline-variant">
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Case weight: 7.2 kg · 60 cases per pallet</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Tamper-evident brass-tone twist lids</span>
+                  </li>
+                </ul>
+              </div>
+              <footer>
+                <button type="button" data-select-format="Retail Cases (12 × 12 oz)" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="select-format-btn w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors cursor-pointer">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Quote Retail Case Pack</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Foodservice Pail -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-7 flex flex-col justify-between gap-6 h-full">
+              <div class="flex flex-col gap-4">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-secondary tabular-nums">20 KG FOODSERVICE PAIL</span>
+                  <span data-design-text-token="mono-sm" class="shrink-0 px-2.5 py-1 rounded-sm bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface">MOQ 2 PAILS</span>
+                </div>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Bulk Kitchen Barnali Pail</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Heavy-duty, food-grade resealable pails engineered for thali restaurants, catering kitchens, highway dhabas, and hotel buffets.
+                </p>
+                <ul class="flex flex-col gap-2 pt-2 border-t border-light-outline-variant">
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Net weight: 20 kg · 36 pails per pallet</span>
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Custom spice &amp; oil ratio at 10+ pails</span>
+                  </li>
+                </ul>
+              </div>
+              <footer>
+                <button type="button" data-select-format="Bulk Kitchen Pails (20 kg)" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="select-format-btn w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors cursor-pointer">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Quote Bulk Kitchen Pails</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+
+          <!-- Trade Specs Table -->
+          <div id="specs" class="rounded border border-light-outline-variant bg-light-surface-container-lowest overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+                  <th class="px-5 py-3.5 font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">SKU</th>
+                  <th class="px-5 py-3.5 font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">RECIPE</th>
+                  <th class="px-5 py-3.5 font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">HEAT</th>
+                  <th class="px-5 py-3.5 font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">CASE TI × HI</th>
+                  <th class="px-5 py-3.5 font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">LEAD TIME</th>
+                  <th class="px-5 py-3.5 font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">CERTIFICATION</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr>
+                  <td class="px-5 py-3.5 font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">JP-101</td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Kairi Mango Achaar</td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Medium</td>
+                  <td class="px-5 py-3.5 font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">12 × 5 (60/plt)</td>
+                  <td class="px-5 py-3.5 font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">3 Days</td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">FSSAI · 100% Vegetarian</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-3.5 font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">JP-102</td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Nimbu &amp; Kashmiri Mirch</td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-primary" data-design-text-token="body-md">Fiery</td>
+                  <td class="px-5 py-3.5 font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">12 × 5 (60/plt)</td>
+                  <td class="px-5 py-3.5 font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">3 Days</td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">FSSAI · No Vinegar</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-3.5 font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">JP-103</td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Lahsun &amp; Methi Achaar</td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Medium</td>
+                  <td class="px-5 py-3.5 font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">12 × 5 (60/plt)</td>
+                  <td class="px-5 py-3.5 font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">4 Days</td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">FSSAI · Cold-Pressed Oil</td>
+                </tr>
+                <tr>
+                  <td class="px-5 py-3.5 font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">JP-104</td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Gajar-Gobhi Shalgam</td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Mild</td>
+                  <td class="px-5 py-3.5 font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">12 × 5 (60/plt)</td>
+                  <td class="px-5 py-3.5 font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">3 Days</td>
+                  <td class="px-5 py-3.5 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">FSSAI · Jaggery Brine</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Inline Bulk Inquiry Form -->
+      <section id="wholesale-form" class="bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-5 lg:px-12 py-16 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <div class="lg:col-span-5 flex flex-col gap-6">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">WHOLESALE &amp; SAMPLE REQUEST</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+              Order Jaksh wholesale cases or a tasting box.
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Share your store, kirana, or kitchen details and our Unjha trade desk will send tiered GST pricing, transport quotes, and sample dispatch within 1 business day.
+            </p>
+
+            <div class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-5 flex flex-col gap-3">
+              <div class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">inventory_2</span>
+                <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Complimentary 4-Jar Village Tasting Box</h3>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Verified grocery buyers and restaurant chefs receive four 200 g Jaksh glass jars shipped free before placing a bulk case or pail order.
+              </p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <form id="quote-form" class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-6 lg:p-8 flex flex-col gap-6">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <!-- Business Name -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                  <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Store, mart, or kitchen name</span>
+                  <input id="biz-name" type="text" required placeholder="e.g. Patel Kirana &amp; Spices" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </label>
+
+                <!-- Buyer Email -->
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+                  <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Buyer email</span>
+                  <div class="relative flex items-center">
+                    <span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3.5 pointer-events-none">mail</span>
+                    <input id="buyer-email" type="email" required placeholder="buying@patelkirana.in" inputmode="email" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  </div>
+                </label>
+
+                <!-- Business Type -->
+                <label class="flex flex-col gap-1.5">
+                  <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Account type</span>
+                  <select id="account-type" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <option value="Specialty Grocer">Kirana / Specialty Grocer</option>
+                    <option value="Restaurant or Dhaba">Restaurant, Thali or Dhaba</option>
+                    <option value="Wholesale Distributor">Regional Distributor</option>
+                    <option value="Export Buyer">Export / Overseas Buyer</option>
+                  </select>
+                </label>
+
+                <!-- Pack Format -->
+                <label class="flex flex-col gap-1.5">
+                  <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Preferred pack format</span>
+                  <select id="pack-format" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <option value="Retail Cases (12 × 12 oz)">Retail Cases (12 × 12 oz)</option>
+                    <option value="Bulk Kitchen Pails (20 kg)">Bulk Kitchen Pails (20 kg)</option>
+                    <option value="Mixed Cases &amp; Pails">Mixed Cases &amp; Pails</option>
+                    <option value="Buyer Sample Kit">Village Tasting Box (4 × 200 g)</option>
+                  </select>
+                </label>
+              </div>
+
+              <!-- Notes / Selected SKUs -->
+              <label class="flex flex-col gap-1.5">
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Recipes &amp; estimated opening volume</span>
+                <textarea id="order-notes" rows="3" placeholder="e.g. 10 cases Kairi Mango Achaar, 5 cases Nimbu &amp; Kashmiri Mirch..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+              </label>
+
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">
+                  Trade desk replies within 1 business day.
+                </span>
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors cursor-pointer">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Request Wholesale Quote</span>
+                </button>
+              </div>
+
+              <div id="quote-confirmation" class="hidden rounded border border-light-secondary bg-light-surface-container-low p-4 flex items-start gap-3" role="status">
+                <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">check_circle</span>
+                <div class="flex flex-col gap-1">
+                  <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Wholesale request received</span>
+                  <span id="quote-confirmation-text" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Our Unjha trade desk will send your price sheet within 1 business day.</span>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-5 lg:px-12 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">JAKSH PICKLES · GAON KUTIR</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">UNJHA, GUJARAT · WHOLESALE@JAKSHPICKLES.IN</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-6">
+          <a href="#catalog" data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary">Catalog</a>
+          <a href="#formats" data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary">Pack Formats</a>
+          <a href="#specs" data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary">Trade Specs</a>
+          <a href="#wholesale-form" data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary">Bulk Inquiry</a>
+        </div>
+      </div>
+      <div class="village-band w-full" aria-hidden="true"></div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const filterButtons = document.querySelectorAll('.heat-filter-btn');
+      const skuCards = document.querySelectorAll('.sku-card');
+      const orderNotes = document.getElementById('order-notes');
+      const packFormat = document.getElementById('pack-format');
+      const quoteForm = document.getElementById('quote-form');
+      const confirmation = document.getElementById('quote-confirmation');
+      const confirmationText = document.getElementById('quote-confirmation-text');
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const level = btn.getAttribute('data-heat-filter');
+          filterButtons.forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle('bg-light-primary', active);
+            b.classList.toggle('text-light-on-primary', active);
+            b.classList.toggle('border-light-primary', active);
+            b.classList.toggle('bg-light-surface-container-lowest', !active);
+            b.classList.toggle('text-light-on-surface', !active);
+            b.classList.toggle('border-light-outline-variant', !active);
+          });
+          skuCards.forEach((card) => {
+            const match = level === 'all' || card.getAttribute('data-heat') === level;
+            card.classList.toggle('hidden', !match);
+          });
+        });
+      });
+
+      document.querySelectorAll('.select-sku-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const sku = btn.getAttribute('data-select-sku');
+          if (orderNotes && sku) {
+            const current = orderNotes.value.trim();
+            if (!current.includes(sku)) {
+              orderNotes.value = current ? `${current}\n- ${sku}` : `- ${sku}`;
+            }
+          }
+          document.getElementById('wholesale-form')?.scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+      document.querySelectorAll('.select-format-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const format = btn.getAttribute('data-select-format');
+          if (packFormat && format) {
+            packFormat.value = format;
+          }
+          document.getElementById('wholesale-form')?.scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+      if (quoteForm) {
+        quoteForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const biz = document.getElementById('biz-name')?.value || 'your team';
+          const format = packFormat?.value || 'wholesale order';
+          if (confirmation && confirmationText) {
+            confirmationText.textContent = `Namaste ${biz}. We logged your ${format} inquiry and will send tiered GST pricing within 1 business day.`;
+            confirmation.classList.remove('hidden');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

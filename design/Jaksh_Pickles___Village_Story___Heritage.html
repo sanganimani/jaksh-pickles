@@ -1,0 +1,310 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jaksh Pickles — Village Story &amp; Heritage</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'light-primary': '#A63A1E',
+            'light-on-primary': '#FFFFFF',
+            'light-primary-container': '#862B13',
+            'light-on-primary-container': '#FFE5DD',
+            'light-secondary': '#2D4F22',
+            'light-on-secondary': '#FFFFFF',
+            'light-secondary-container': '#DCE8D3',
+            'light-on-secondary-container': '#1B3314',
+            'light-surface': '#F6EFE2',
+            'light-surface-container-lowest': '#FCF8F0',
+            'light-surface-container-low': '#EFE4D0',
+            'light-surface-container': '#E7D8C0',
+            'light-surface-variant': '#E2D3BA',
+            'light-on-surface': '#261A12',
+            'light-on-surface-variant': '#594639',
+            'light-outline-variant': '#D6C6B0',
+            'turmeric': '#C98212',
+          },
+          fontFamily: {
+            'headline': ['"Rozha One"', 'serif'],
+            'body': ['"Hind"', 'sans-serif'],
+            'mono': ['"Spline Sans Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-lg': ['54px', { lineHeight: '60px', letterSpacing: '-0.2px', fontWeight: '400' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '400' }],
+            'headline-lg': ['38px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '400' }],
+            'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+            'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+            'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+            'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+            'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+            'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+            'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+          },
+          borderRadius: {
+            'sm': '4px',
+            'DEFAULT': '8px',
+            'md': '8px',
+            'lg': '12px',
+            'full': '9999px',
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&amp;family=Rozha+One&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .village-band {
+      background-image: repeating-linear-gradient(
+        90deg,
+        #A63A1E 0px,
+        #A63A1E 12px,
+        #C98212 12px,
+        #C98212 24px,
+        #2D4F22 24px,
+        #2D4F22 36px,
+        #F6EFE2 36px,
+        #F6EFE2 48px
+      );
+      height: 6px;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Village Handloom Ribbon -->
+    <div class="village-band w-full" aria-hidden="true"></div>
+
+    <!-- Top Site Navigation (Shell Parity) -->
+    <header class="sticky top-0 z-30 border-b border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-5 lg:px-12 py-4 flex items-center justify-between gap-6">
+        <a href="../homepage-village/HomepageVillage.html" class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center border border-light-primary-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_florist</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface leading-none tracking-wide">JAKSH PICKLES</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">GAON ACHAAR · WHOLESALE</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-8">
+          <a href="../homepage-village/HomepageVillage.html#catalog" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors">Achaar Catalog</a>
+          <a href="../homepage-village/HomepageVillage.html#formats" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors">Pack Formats</a>
+          <a href="../homepage-village/HomepageVillage.html#specs" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors">Trade Specs</a>
+          <a href="#top" aria-current="page" data-design-text-token="label-lg" class="font-body text-label-lg text-light-primary underline underline-offset-8 decoration-2">Our Story</a>
+          <a href="../homepage-village/HomepageVillage.html#wholesale-form" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors">Bulk Inquiry</a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <a href="../homepage-village/HomepageVillage.html#wholesale-form" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors whitespace-nowrap">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Request Quote</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Heritage Hero -->
+      <section class="border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-5 lg:px-12 py-12 lg:py-16 flex flex-col gap-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+            <div class="lg:col-span-7 flex flex-col gap-4">
+              <div class="inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-sm border border-light-outline-variant bg-light-surface-container-low">
+                <span class="material-symbols-outlined text-label-md text-light-primary" aria-hidden="true">foundation</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">EST. 1994 · UNJHA COURTYARD HERITAGE</span>
+              </div>
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+                Born in an Unjha courtyard, cured by the Gujarat sun.
+              </h1>
+            </div>
+            <div class="lg:col-span-5 flex flex-col gap-4">
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                What started as grandmother Savita Patel’s seasonal barnali jars for neighboring families now supplies grocers and kitchens across India—without ever leaving the courtyard sun-curing rhythm.
+              </p>
+              <div class="flex flex-wrap items-center gap-6 pt-2 border-t border-light-outline-variant">
+                <div class="flex flex-col">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">30+ YEARS</span>
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Family recipe lineage</span>
+                </div>
+                <div class="flex flex-col">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">42 ARTISANS</span>
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Village women’s collective</span>
+                </div>
+                <div class="flex flex-col">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">14 DAYS</span>
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant">Natural rooftop dhoop</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded border-2 border-light-outline-variant bg-light-surface-container-lowest p-3 flex flex-col gap-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAzRPdYp8SwBZJbIgp2ou7uBd_Ldh19aS8BsjIjQ1-_upe85RNFcxnY7fAeXTBmEuBAGN7APO9mj1L-Sd7Quw6eBIIYvlG8nYyPoRgSH6LkXOYThMv44p-F-Ik0WSdY9zLQ7Vvik_f-JAh8rMgPN_wpHXRdgJrioRl_5sJeSOQbD3IMSHOcBKlZPPVT-k5CuNFNR5a-JRRL0GqUWrQYftfUoYLGPiCRG9WQnPEyg43Pt1QhJ9SETxF3hJ-h_TKu0F_CHA" alt="Ceramic barnali pots and glass jars covered in muslin cloth sun-curing in an Unjha village courtyard" class="w-full aspect-[16/9] max-h-[480px] object-cover rounded-sm" data-stitch-original-src="f04cb93efc12836c===../../images/village_courtyard_drying.jpg">
+            <div class="flex flex-wrap items-center justify-between gap-2 px-1">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">MORNING DHOOP · TERRACOTTA COURTYARD, UNJHA</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">MUSLIN-COVERED BARNALI MATURATION</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Four-Step Village Craft Process -->
+      <section class="border-b border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-5 lg:px-12 py-16 flex flex-col gap-10">
+          <div class="flex flex-col gap-2 max-w-2xl">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">FROM ORCHARD TO JAKSH JAR</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+              How every batch is crafted in the village.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <article class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-6 flex flex-col gap-3 h-full">
+              <div class="flex items-center justify-between gap-2">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary">STEP 01</span>
+                <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">agriculture</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Dawn Orchard Harvest</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Firm Rajapuri mangoes and kagzi limes are hand-picked before sunrise, washed in well water, and hand-cut with traditional sarotas.
+              </p>
+            </article>
+
+            <article class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-6 flex flex-col gap-3 h-full">
+              <div class="flex items-center justify-between gap-2">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary">STEP 02</span>
+                <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">wb_sunny</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Courtyard Sun-Curing</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Salted fruit rests in glazed ceramic barnalis under breathable cotton muslin for 14 days of natural Gujarat sunshine.
+              </p>
+            </article>
+
+            <article class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-6 flex flex-col gap-3 h-full">
+              <div class="flex items-center justify-between gap-2">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary">STEP 03</span>
+                <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">grain</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Stone-Ground Masala</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Unjha fennel, fenugreek, and Kashmiri chilies are sun-roasted and coarsely pounded so every spoonful keeps texture and aroma.
+              </p>
+            </article>
+
+            <article class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-6 flex flex-col gap-3 h-full">
+              <div class="flex items-center justify-between gap-2">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary">STEP 04</span>
+                <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">verified</span>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Kachchi Ghani Seal</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Warm cold-pressed mustard oil locks in natural acidity—giving every Jaksh jar an 18-month shelf life with zero synthetic preservatives.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sourcing & Village Kitchen Split -->
+      <section class="border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-5 lg:px-12 py-16 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-2.5 flex flex-col gap-2">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDh_qUupTe6aS6ubB8f9KeM4b4LL_JWy_3L-QE18aHouod-tSK68XuxSKu21hNF0e6YIbqJEPu3TtySd4BWVDruiKJ_tkXFipDlF8i-XDqyi38Yb1ZHMwwCTD0DeEkUH_T7WjoPsQRFAHI_icH4yqL8_JbcJAMW33bPiCBmQXReu05CBZFf0HWf3sqSly7pWo_1mRnccgRZFRSCVD76xvYI62Qtccflk-DmMjE552KqQvYiGQrOKIRiG8NpEbp-X9_V" alt="Whole mustard seeds, turmeric, and red chilies ground on a traditional stone sil-batta" class="w-full aspect-[4/3] object-cover rounded-sm" data-stitch-original-src="7ee54447da7ce2fc===../../images/village_spice_grinding.jpg">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant px-1">STONE-POUNDED SPICE BLENDS</span>
+            </div>
+            <div class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-2.5 flex flex-col gap-2">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAl2pjqBjAbf6xWUgUMbS8Skv75NopsjSrmlbxtndALfhXHw9IbNkV_O3NeN-4oajsfneMEyXWACEsO3sm7AWSnpbjsn7mhV8jkvzoKOE_KdHRFBE2O-zjjAKo8zAG5-Or-7Trm1hn6ufh-AENdHsB4_UCsbzBAlIlMsYkw5NpEN81ftpNpalueA9zejVkliEpXGHOypZvvLLtl0JDj1roFHl-jkfd8crgeyF-gQ7rYx70NtFzVTyob-eRZDMi3F9_GmNw" alt="Village artisans inspecting sealed Jaksh glass pickle jars on a wooden packing table" class="w-full aspect-[4/3] object-cover rounded-sm" data-stitch-original-src="8e95566857fd9d5a===../../images/village_founders_kitchen.jpg">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant px-1">FSSAI-CERTIFIED VILLAGE KITCHEN</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col gap-6">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">ROOTED IN COMMUNITY</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface text-balance">
+              Direct farm partnerships and clean commercial standards.
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Every jar of Jaksh Pickles supports 18 smallholder mango and spice farms around Mehsana and Unjha. Our women-led kitchen collective pairs heirloom recipes with batch-tested pH checks, tamper-evident glass sealing, and reliable pallet dispatch.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-4 flex flex-col gap-1">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Zero Synthetic Vinegar</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Preserved naturally with sea salt, lime juice, and cold-pressed mustard oil.</span>
+              </div>
+              <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-4 flex flex-col gap-1">
+                <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Batch-Coded Traceability</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Every retail case and 20 kg pail carries harvest origin and cure-date lot codes.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Wholesale Callout Banner -->
+      <section class="bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-5 lg:px-12 py-14 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div class="flex flex-col gap-2 max-w-2xl">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">TASTE THE COURTYARD BATCH</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+              Bring authentic Jaksh village achaar to your shelves or kitchen.
+            </h2>
+          </div>
+          <div class="flex flex-wrap items-center gap-4 shrink-0">
+            <a href="../homepage-village/HomepageVillage.html#wholesale-form" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors whitespace-nowrap">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Request Tasting Box</span>
+            </a>
+            <a href="../homepage-village/HomepageVillage.html#catalog" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low transition-colors whitespace-nowrap">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Explore Achaar Catalog</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer class="border-t border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-5 lg:px-12 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">JAKSH PICKLES · GAON KUTIR</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">UNJHA, GUJARAT · WHOLESALE@JAKSHPICKLES.IN</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-6">
+          <a href="../homepage-village/HomepageVillage.html#catalog" data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary">Catalog</a>
+          <a href="../homepage-village/HomepageVillage.html#formats" data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary">Pack Formats</a>
+          <a href="#top" data-design-text-token="label-md" class="font-body text-label-md text-light-primary">Our Story</a>
+          <a href="../homepage-village/HomepageVillage.html#wholesale-form" data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant hover:text-light-primary">Bulk Inquiry</a>
+        </div>
+      </div>
+      <div class="village-band w-full" aria-hidden="true"></div>
+    </footer>
+
+  </div>
+
+
+</body></html>
